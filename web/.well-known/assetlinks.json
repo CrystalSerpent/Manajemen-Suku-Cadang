@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.sparkling_daifuku_19b79b.twa",
+        "sha256_cert_fingerprints": ["FC:CF:26:75:B5:E7:AE:AD:D4:F6:5A:77:9C:4D:F8:25:0F:EE:33:4A:64:60:82:7B:27:E2:D6:42:5B:F0:20:2F"]
+      }
+    }]

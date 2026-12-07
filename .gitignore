@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+tools/uji/shots/
+*.keystore
+signing-key-info.txt
