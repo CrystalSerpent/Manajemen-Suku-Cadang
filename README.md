@@ -2,7 +2,7 @@
 
 Aplikasi bengkel motor untuk **melatih karyawan baru memilih sparepart yang tepat**. Pengetahuan karyawan senior (part mana cocok untuk motor apa, ciri-cirinya, letaknya di rak) disimpan di sistem, sehingga karyawan baru tidak perlu terus bertanya.
 
-Proyek individu Fundamen Sains Data · Muchamad Aril Kurniawan (25523115)
+Proyek individu Fundamen Sains Data · Muchamad Aril Kurniawan (25523115) · Kode SIRKEL: SIRKEL-04
 
 | | Link |
 | --- | --- |
